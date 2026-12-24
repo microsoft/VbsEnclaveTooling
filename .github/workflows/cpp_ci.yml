@@ -33,7 +33,7 @@ jobs:
         uses: NuGet/setup-nuget@fd55a6f3b34392fa83fde1454582407d8c714123 # v4.0
 
       - name: Setup vcpkg
-        uses: lukka/run-vcpkg@b1a0dd252f06b9e25b3c022a9a03bd7a427fb6a2 # v11.6
+        uses: lukka/run-vcpkg@c44e6faf1a63061f4191a7cca2814d3873963165 # v11.7
         with:
           # 2025.09.17 release.
           vcpkgGitCommitId: '4334d8b4c8916018600212ab4dd4bbdc343065d1'
